@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-image:url(new.css);                                                                                                                                                                                                     
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+header {
+    background: #1e293b;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #00f5d4;
+}
+
+nav a {
+    color: #f8fafc;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #22d3ee;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    color: #22d3ee;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.hero .btn {
+    background: #22d3ee;
+    color: #0f172a;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.hero .btn:hover {
+    background: #06b6d4;
+}
+
+.alerts {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.alerts h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #22d3ee;
+}
+
+.alert-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #00f5d4;
+}
+
+.card p {
+    font-size: 1rem;
+}
+
+.report {
+    padding: 60px 20px;
+    background: #1e293b;
+    text-align: center;
+}
+
+.report h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #22d3ee;
+}
+
+.report form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: auto;
+}
+
+.report input,
+.report textarea {
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.report button {
+    padding: 15px;
+    background: #22d3ee;
+    color: #0f172a;
+    border: none;
+    font-size: 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.report button:hover {
+    background: #06b6d4;
+}
+
+footer {
+    background: #1e293b;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
